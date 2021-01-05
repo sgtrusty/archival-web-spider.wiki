@@ -37,3 +37,11 @@ Docker running command:
 docker build -t python-dev .
 docker run -ti --entrypoint bash -v C:\PATH\TO\CLONED\REPO:/mnt/shared python-dev
 ```
+
+If you don't want a shared folder, you can ommit the "-v" (volume) option.
+
+After you have your environment, run the commands:
+```sh
+pip install . # or pip install -r requirements.txt
+python3 scripts/example_script.py # for an example
+```
